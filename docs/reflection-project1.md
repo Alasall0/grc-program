@@ -6,6 +6,8 @@
 
 ---
 
+> **Status note, 2026-12-22.** This note was written while R-001 was still open. The cause was found on 2026-07-12. The firewall interface was configured as an access port with no membership in VLANs 20 or 30, not a virtual NIC driver problem as suspected below. See the [risk register](../risk-register/risk-register.md).
+
 ## Purpose
 
 This note captures what I learned building Project 1, both the technical lessons and the process lessons. It is written honestly, including the parts that did not go as planned, because tracking what actually happened is more useful than recording a clean version that leaves out the problems.

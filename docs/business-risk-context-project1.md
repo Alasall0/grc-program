@@ -8,6 +8,8 @@
 
 ---
 
+> **Status note, 2026-12-22.** This document describes the environment as of 2026-07-01. The segmentation gap it calls R-001 was closed and verified on 2026-07-12. See the [risk register](../risk-register/risk-register.md).
+
 ## Purpose
 
 This document explains the work of Project 1 in business terms. It covers the business problems the project addresses, what an attacker takes advantage of when these controls are missing, and how a governance team uses the artifacts this project produced. It is written for a reader who does not need the technical detail but does need to understand the risk and the value.
